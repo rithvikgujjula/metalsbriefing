@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-08T22:31:39.888049+00:00",
+ "updated": "2026-12-10T01:39:09.843318+00:00",
  "engine": "OpenBB Platform (yfinance provider)",
  "tape": [
   {
    "sym": "HRC=F",
    "name": "HRC (CME)",
-   "last": 1460.0,
-   "chg_pct": 3.03,
+   "last": 1454.0,
+   "chg_pct": 2.9,
    "source": "yfinance"
   },
   {
    "sym": "HG=F",
    "name": "Copper",
    "last": 5.58,
-   "chg_pct": 2.05,
+   "chg_pct": 1.33,
    "source": "yfinance"
   },
   {
    "sym": "ALI=F",
    "name": "Aluminum",
-   "last": 2797.5,
-   "chg_pct": -1.74,
+   "last": 2808.5,
+   "chg_pct": -1.71,
    "source": "yfinance"
   },
   {
@@ -53,10 +53,6 @@
   }
  ],
  "hrc_series": [
-  {
-   "d": "2026-08-03",
-   "c": 1190.0
-  },
   {
    "d": "2026-08-04",
    "c": 1193.0
@@ -411,7 +407,11 @@
   },
   {
    "d": "2026-12-08",
-   "c": 1460.0
+   "c": 1413.0
+  },
+  {
+   "d": "2026-12-09",
+   "c": 1454.0
   }
  ],
  "skipped": [
