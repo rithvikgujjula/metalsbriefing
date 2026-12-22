@@ -1,62 +1,58 @@
 {
- "updated": "2026-12-21T20:22:47.724125+00:00",
+ "updated": "2026-12-22T18:06:16.918835+00:00",
  "engine": "OpenBB Platform (yfinance provider)",
  "tape": [
   {
    "sym": "HRC=F",
    "name": "HRC (CME)",
-   "last": 1467.0,
-   "chg_pct": 3.75,
+   "last": 1481.0,
+   "chg_pct": 4.74,
    "source": "yfinance"
   },
   {
    "sym": "HG=F",
    "name": "Copper",
-   "last": 5.48,
-   "chg_pct": 1.88,
+   "last": 5.45,
+   "chg_pct": 0.69,
    "source": "yfinance"
   },
   {
    "sym": "ALI=F",
    "name": "Aluminum",
-   "last": 2808.25,
-   "chg_pct": -4.12,
+   "last": 2737.75,
+   "chg_pct": -5.36,
    "source": "yfinance"
   },
   {
    "sym": "NUE",
    "name": "Nucor",
-   "last": 265.8,
-   "chg_pct": -0.32,
+   "last": 267.28,
+   "chg_pct": 0.59,
    "source": "yfinance"
   },
   {
    "sym": "STLD",
    "name": "Steel Dynamics",
-   "last": 214.32,
-   "chg_pct": 0.14,
+   "last": 217.37,
+   "chg_pct": 0.87,
    "source": "yfinance"
   },
   {
    "sym": "CLF",
    "name": "Cliffs",
-   "last": 12.36,
-   "chg_pct": 3.78,
+   "last": 12.59,
+   "chg_pct": 0.68,
    "source": "yfinance"
   },
   {
    "sym": "RS",
    "name": "Reliance",
-   "last": 404.97,
-   "chg_pct": 0.46,
+   "last": 406.06,
+   "chg_pct": -0.06,
    "source": "yfinance"
   }
  ],
  "hrc_series": [
-  {
-   "d": "2026-08-14",
-   "c": 1196.0
-  },
   {
    "d": "2026-08-17",
    "c": 1196.0
@@ -411,7 +407,11 @@
   },
   {
    "d": "2026-12-21",
-   "c": 1467.0
+   "c": 1414.0
+  },
+  {
+   "d": "2026-12-22",
+   "c": 1481.0
   }
  ],
  "skipped": [
